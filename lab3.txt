@@ -1,5 +1,5 @@
 ======================================================================
- LAB 3 - Movie Recommendations                     (20 points, ~2h)
+ LAB 3 - Movie Recommendations                     (20 points)
 ======================================================================
 
 Add users and star ratings to MvcMovie, then recommend 2 movies to

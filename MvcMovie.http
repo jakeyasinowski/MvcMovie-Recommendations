@@ -1,0 +1,7 @@
+@baseUrl = http://localhost:5003
+
+### Get recommendations for an existing user
+GET {{baseUrl}}/api/users/1/recommendations
+
+### A missing user returns 404
+GET {{baseUrl}}/api/users/999999/recommendations
